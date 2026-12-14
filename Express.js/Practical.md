@@ -64,13 +64,8 @@ Welcome to my Express.js Application!
 
 ## 8. Screenshots
 
-### Screenshot 1: Express.js Server Execution
-
-![Express.js Server Execution](Screenshots/express-terminal.png)
-
-### Screenshot 2: Express.js Browser Output
-
-![Express.js Browser Output](Screenshots/express-browser.png)
+Screenshots of the practical execution are not included.
+The successful execution was verified through the VS Code terminal and web browser.
 
 ## 9. Result
 
