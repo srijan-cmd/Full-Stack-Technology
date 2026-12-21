@@ -1,4 +1,6 @@
+## Live Demo
 
+[Open Student Record Explorer](https://srijan-cmd.github.io/Full-Stack-Technology/Experiment-1-JavaScript-Lab/)
 # Student Record Explorer
 
 ## Description
